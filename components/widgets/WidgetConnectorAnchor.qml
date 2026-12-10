@@ -5,9 +5,13 @@
 
 import QtQuick
 import QtQuick.Shapes
+import QtQuick.Controls.impl as CP
 import Victron.VenusOS
 
-Image {
+CP.ColorImage {
+    color: Theme.colorScheme === Theme.Dark
+           ? Theme.color_overviewPage_widget_border
+           : "transparent"
 	id: root
 
 	property int location

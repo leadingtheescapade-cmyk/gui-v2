@@ -14,8 +14,8 @@
     "color_darkRed": "#491C1B",
     "color_darkGreen": "#223817",
 
-    "color_ok": "color_blue",
-    "color_darkOk": "color_darkBlue",
+    "color_ok": "#D9BD88",
+    "color_darkOk": "#203C50",
     "color_warning": "color_orange",
     "color_darkWarning": "color_darkOrange",
     "color_critical": "color_red",
@@ -32,8 +32,8 @@
 
     "color_focus_highlight": "color_green",
 
-    "color_button": "#795026",
-    "color_button_down": "#4B3019",
+    "color_button": "#B48B4D",
+    "color_button_down": "#795026",
     "color_button_down_text": "#FFF4DF",
     "color_button_icon": "#D9BD88",
     "color_button_icon_down": "#FFE0A0",
@@ -42,8 +42,8 @@
 
     "color_modalDialog_border": "#B48B4D",
 
-    "color_radioButton_indicator_on": "color_ok",
-    "color_radioButton_indicator_off": "color_gray3",
+    "color_radioButton_indicator_on": "#D9BD88",
+    "color_radioButton_indicator_off": "#516571",
     "color_radioButton_indicator_disabled": "color_gray2",
 
     "color_listItem_background": "#142735",
@@ -54,24 +54,24 @@
     "color_listItem_secondaryText": "#B8CBD5",
     "color_listItem_highAccessLevel": "color_darkOrange",
 
-    "color_scrollBar_bar": "color_gray2",
+    "color_scrollBar_bar": "#80683F",
 
-    "color_splash_logo": "color_white",
+    "color_splash_logo": "#F4D8A3",
 
     "color_switch_groove_disabled": "color_gray4",
     "color_switch_groove_off": "transparent",
-    "color_switch_groove_on": "color_ok",
-    "color_switch_groove_border_off": "color_gray4",
+    "color_switch_groove_on": "#B48B4D",
+    "color_switch_groove_border_off": "#80683F",
     "color_switch_groove_border_on": "transparent",
 
     "color_navigationBar_button_on": "#F4D8A3",
     "color_navigationBar_button_off": "#A4B6C3",
 
     "color_toastNotification_foreground": "color_font_primary",
-    "color_toastNotification_background_informative": "#295C91",
+    "color_toastNotification_background_informative": "#203C50",
     "color_toastNotification_background_warning": "#BD7624",
     "color_toastNotification_background_error": "#BF4845",
-    "color_toastNotification_highlight_informative": "color_blue",
+    "color_toastNotification_highlight_informative": "#D9BD88",
     "color_toastNotification_highlight_warning": "color_warning",
     "color_toastNotification_highlight_error": "color_critical",
 
@@ -94,35 +94,35 @@
 
     "color_overviewPage_widget_background": "#203C50",
     "color_overviewPage_widget_border": "#B48B4D",
-    "color_overviewPage_widget_solar_graph_bar": "color_ok",
-    "color_overviewPage_widget_battery_background": "color_blue",
+    "color_overviewPage_widget_solar_graph_bar": "#D9BD88",
+    "color_overviewPage_widget_battery_background": "#795026",
 
     "color_boatPage_background": "#030A12",
 
     "color_briefPage_background": "#030A12",
-    "color_briefPage_battery_value_text_color": "color_gray5",
-    "color_briefPage_battery_unit_text_color": "color_gray4",
-    "color_briefPage_circularGauge_shine": "#BBFFFFFF",
-    "color_briefPage_sidePanel_loadGraph_dotColor": "color_gray3",
+    "color_briefPage_battery_value_text_color": "#FFF4DF",
+    "color_briefPage_battery_unit_text_color": "#B8CBD5",
+    "color_briefPage_circularGauge_shine": "#BBD9BD88",
+    "color_briefPage_sidePanel_loadGraph_dotColor": "#80683F",
 
     "color_levelsPage_tankIcon": "color_white",
     "color_levelsPage_tank_title": "color_black",
     "color_levelsPage_fallingGauge_alarmIcon": "color_red",
     "color_levelsPage_risingGauge_alarmIcon": "color_white",
-    "color_levelsPage_gauge_backgroundColor": "color_gray1",
-    "color_levelsPage_gauge_separatorBarColor": "color_background_secondary",
+    "color_levelsPage_gauge_backgroundColor": "#142735",
+    "color_levelsPage_gauge_separatorBarColor": "#142735",
 
     "color_levelsPage_panel_border_color": "#B48B4D",
 
     "color_levelsPage_environment_panel_background": "#142735",
-    "color_levelsPage_environment_gauge_tick": "color_gray4",
-    "color_levelsPage_environment_gauge_tickText": "color_gray5",
+    "color_levelsPage_environment_gauge_tick": "#B48B4D",
+    "color_levelsPage_environment_gauge_tickText": "#F4D8A3",
     "color_levelsPage_environment_temperatureGauge_highlightValue": "color_font_primary",
 
     "color_solarHistoryErrorView_primaryText": "color_font_primary",
     "color_solarHistoryErrorView_secondaryText": "color_font_secondary",
 
-    "color_settings_gsmModem_signalStrength_active": "color_white",
+    "color_settings_gsmModem_signalStrength_active": "#F4D8A3",
     "color_settings_gsmModem_signalStrength_inactive": "color_darkWhite",
 
     "color_settings_breadcrumb_background_top_page": "#795026",
@@ -130,7 +130,7 @@
     "color_settings_breadcrumb_primaryText": "color_font_primary",
     "color_settings_breadcrumb_secondaryText": "color_font_primary",
 
-    "color_boatPage_needle": "color_white",
-    "color_boatPage_gearHighlighter": "#387DC5",
-    "color_boatPage_icon": "color_white"
+    "color_boatPage_needle": "#F4D8A3",
+    "color_boatPage_gearHighlighter": "#D9BD88",
+    "color_boatPage_icon": "#F4D8A3"
 }

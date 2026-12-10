@@ -13,7 +13,9 @@ CT.Button {
 	id: root
 
 	property color color: !showEnabled ? Theme.color_font_disabled
-			: down ? Theme.color_button_down_text
+			: down ? (Theme.colorScheme === Theme.Dark
+                    && downColor === Theme.color_ok
+                    ? "#030A12" : Theme.color_button_down_text)
 			: Theme.color_font_primary
 	property color backgroundColor: !showEnabled ? Theme.color_background_disabled
 			: down ? downColor

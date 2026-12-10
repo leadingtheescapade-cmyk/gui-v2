@@ -89,7 +89,8 @@ FocusScope {
 					color: mouseArea.enabled === false && model.index !== root.currentIndex
 						   ? Theme.color_font_disabled
 						   : (mouseArea.pressed || model.index === root.currentIndex
-							  ? Theme.color_button_down_text
+							  ? (Theme.colorScheme === Theme.Dark
+               ? "#030A12" : Theme.color_button_down_text)
 							  : Theme.color_font_primary)
 				}
 

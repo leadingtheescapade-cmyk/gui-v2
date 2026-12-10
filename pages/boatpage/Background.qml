@@ -12,6 +12,8 @@ Item {
 		width: Theme.geometry_boatPage_shadow_width
 		height: Theme.geometry_boatPage_shadow_height
 		source: "qrc:/images/boat_glow.png"
+        color: Theme.colorScheme === Theme.Dark
+               ? "#B48B4D" : "transparent"
 	}
 
 	Shadow {

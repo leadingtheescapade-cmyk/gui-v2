@@ -49,8 +49,8 @@ BaseListItem {
 			color: root.type === VenusOS.Notification_Info
 				   ? (root.active ? Theme.color_ok : Theme.color_darkOk)
 				   : root.type === VenusOS.Notification_Warning
-					 ? (root.active ? Theme.color_warning : Theme.color_darkWarning)
-					 : (root.active ? Theme.color_critical : Theme.color_darkCritical)
+					 ? (root.active ? Theme.color_warning : (Theme.colorScheme === Theme.Dark ? Theme.color_warning : Theme.color_darkWarning))
+					 : (root.active ? Theme.color_critical : (Theme.colorScheme === Theme.Dark ? Theme.color_critical : Theme.color_darkCritical))
 			source: root.type === VenusOS.Notification_Info
 					? "qrc:/images/icon_info_32.svg" : "qrc:/images/icon_warning_32.svg"
 		}
