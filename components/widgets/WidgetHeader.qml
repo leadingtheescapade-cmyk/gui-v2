@@ -29,6 +29,9 @@ Row {
 
 	Label {
 		id: titleLabel
+        color: Theme.colorScheme === 0
+               ? "#F4D8A3"
+               : Theme.color_font_primary
 		width: parent.width - icon.width - secondaryLabel.implicitWidth - (2 * Theme.geometry_widgetHeader_spacing)
 		elide: Text.ElideRight
 	}

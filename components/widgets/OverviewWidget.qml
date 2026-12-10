@@ -81,6 +81,16 @@ Rectangle {
 	radius: Theme.geometry_overviewPage_widget_radius
 	color: Theme.color_overviewPage_widget_background
 
+    // Escapade V12: dark-theme panel gradient.
+    gradient: Theme.colorScheme === 0 ? escapadeGradient : null
+
+    Gradient {
+        id: escapadeGradient
+        GradientStop { position: 0.0; color: "#203C50" }
+        GradientStop { position: 0.42; color: "#102330" }
+        GradientStop { position: 1.0; color: "#08131E" }
+    }
+
 	border.width: enabled ? Theme.geometry_overviewPage_widget_border_width : 0
 	border.color: Theme.color_overviewPage_widget_border
 	enabled: false
