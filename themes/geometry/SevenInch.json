@@ -1,9 +1,9 @@
 {
-    "geometry_screen_width": 1024,
+    "geometry_screen_width": 1200,
     "geometry_screen_height": 600,
 
-    "geometry_page_content_horizontalMargin": 40,
-    "geometry_page_content_verticalMargin": 40,
+    "geometry_page_content_horizontalMargin": 24,
+    "geometry_page_content_verticalMargin": 28,
 
     "geometry_icon_size_medium": 32,
 
@@ -83,9 +83,9 @@
     "geometry_separatorBar_size": 1,
     "geometry_separatorBar_horizontalMargin": 8,
 
-    "geometry_statusBar_button_height": 52,
-    "geometry_statusBar_height": 56,
-    "geometry_statusBar_horizontalMargin": 32,
+    "geometry_statusBar_button_height": 44,
+    "geometry_statusBar_height": 48,
+    "geometry_statusBar_horizontalMargin": 24,
     "geometry_statusBar_rightSideRow_horizontalMargin" : 16,
 
     "geometry_tabBar_width": 464,
@@ -102,8 +102,8 @@
     "geometry_navigationBar_initialize_margin": 12,
     "geometry_navigationBar_height": 72,
     "geometry_navigationBar_button_height": 64,
-    "geometry_navigationBar_button_icon_width": 32,
-    "geometry_navigationBar_button_icon_height": 32,
+    "geometry_navigationBar_button_icon_width": 36,
+    "geometry_navigationBar_button_icon_height": 36,
     "geometry_navigationBar_button_spacing": 4,
     "geometry_navigationBar_notifications_redDot_leftMargin": 1,
     "geometry_navigationBar_notifications_redDot_topMargin": 6,
@@ -250,9 +250,9 @@
     "geometry_overviewPage_widget_content_horizontalMargin": 12,
     "geometry_overviewPage_widget_extraContent_topMargin": 6,
     "geometry_overviewPage_widget_sideGauge_margins": 8,
-    "geometry_overviewPage_widget_leftWidgetWidth": 224,
-    "geometry_overviewPage_widget_centerWidgetWidth": 304,
-    "geometry_overviewPage_widget_rightWidgetWidth": 224,
+    "geometry_overviewPage_widget_leftWidgetWidth": 260,
+    "geometry_overviewPage_widget_centerWidgetWidth": 350,
+    "geometry_overviewPage_widget_rightWidgetWidth": 260,
 
     "geometry_overviewPage_widget_battery_background_radius": 4,
     "geometry_overviewPage_widget_battery_gradient_height": 48,
@@ -270,7 +270,7 @@
     "geometry_overviewPage_connector_anchor_height": 12,
     "geometry_overviewPage_connector_anchor_spacing": 4,
 
-    "geometry_overviewPage_layout_expanded_bottomMargin": 40,
+    "geometry_overviewPage_layout_expanded_bottomMargin": 24,
 
     "geometry_overviewPage_widget_solar_graph_bar_width": 8,
     "geometry_overviewPage_widget_solar_graph_bar_radius": 8,
@@ -286,12 +286,12 @@
     "geometry_levelsPage_gaugesView_compact_bottomMargin": 16,
     "geometry_levelsPage_gaugesView_expanded_topMargin": 0,
     "geometry_levelsPage_gaugesView_expanded_bottomMargin" : 40,
-    "geometry_levelsPage_gaugesView_horizontalMargin": 56,
+    "geometry_levelsPage_gaugesView_horizontalMargin": 32,
     "geometry_levelsPage_gauge_spacing_large": 176,
     "geometry_levelsPage_gauge_spacing_medium": 55,
     "geometry_levelsPage_gauge_spacing_small": 16,
     "geometry_levelsPage_gauge_spacing_tiny": 8,
-    "geometry_levelsPage_panel_max_width": 224,
+    "geometry_levelsPage_panel_max_width": 250,
     "geometry_levelsPage_panel_radius": 16,
     "geometry_levelsPage_panel_border_width": 1,
     "geometry_levelsPage_panel_spacing": 12,
@@ -411,7 +411,7 @@
 
     "geometry_settings_breadcrumb_height": 38,
     "geometry_settings_breadcrumb_horizontalMargin": 15,
-    "geometry_settings_breadcrumb_topMargin": 9,
+    "geometry_settings_breadcrumb_topMargin": 5,
     "geometry_settingsListHeader_topPadding": 8,
     "geometry_settingsListHeader_bottomPadding": 2,
     "geometry_settingsListNavigation_height": 64,

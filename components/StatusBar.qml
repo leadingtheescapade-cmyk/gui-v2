@@ -56,7 +56,7 @@ FocusScope {
 		height: Theme.geometry_statusBar_button_height
 		backgroundColor: "transparent"  // don't show background when disabled
 		display: C.AbstractButton.IconOnly
-		color: Theme.color_ok
+		color: escapadeGoldPressed ? "#030A12" : Theme.color_ok
 		opacity: enabled && Global.pageManager?.interactivity === VenusOS.PageManager_InteractionMode_Interactive ? 1.0 : 0.0
 		onActiveFocusChanged: {
 			if (activeFocus) {
@@ -210,15 +210,15 @@ FocusScope {
 		anchors.centerIn: parent
 		font.pixelSize: 22
 		visible: !breadcrumbs.visible
-		text: ClockTime.currentTime
+		text: ""
 	}
 
 	Row {
 		id: connectivityRow
 
 		anchors {
-			left: clockLabel.right
-			leftMargin: Theme.geometry_statusBar_rightSideRow_horizontalMargin
+			horizontalCenter: parent.horizontalCenter
+			horizontalCenterOffset: 0
 			verticalCenter: parent.verticalCenter
 		}
 		visible: !breadcrumbs.visible

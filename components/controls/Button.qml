@@ -13,6 +13,7 @@ CT.Button {
 	id: root
 
 	property color color: !showEnabled ? Theme.color_font_disabled
+			: escapadeGoldPressed ? "#030A12"
 			: down ? (Theme.colorScheme === Theme.Dark
                     && downColor === Theme.color_ok
                     ? "#030A12" : Theme.color_button_down_text)
@@ -27,10 +28,11 @@ CT.Button {
 	property alias radius: backgroundRect.radius
 	property real highlightMargins
 	property bool showEnabled: enabled
+	readonly property bool escapadeGoldPressed: pressEffect.useGold && pressEffect.goldActive && pressEffect.brightGold
 
 	onPressed: pressEffect.start(pressX/width, pressY/height)
 	onReleased: pressEffect.stop()
-	onCanceled: pressEffect.stop()
+	onCanceled: pressEffect.cancel()
 
 	down: pressed || checked
 	spacing: Theme.geometry_button_spacing
@@ -58,6 +60,8 @@ CT.Button {
 
 		PressEffect {
 			id: pressEffect
+			brightGold: true
+			goldEnabled: root.showEnabled && root.enabled && (root.downColor === Theme.color_ok || root.downColor.a === 0)
 			radius: backgroundRect.radius
 			anchors.fill: parent
 		}

@@ -15,7 +15,7 @@ MouseArea {
 
 	onPressed: if (effectEnabled) pressEffect.start(mouseX/width, mouseY/height)
 	onReleased: if (effectEnabled) pressEffect.stop()
-	onCanceled: if (effectEnabled) pressEffect.stop()
+	onCanceled: pressEffect.cancel()
 
 	PressEffect {
 		id: pressEffect

@@ -45,7 +45,7 @@ jobs:
             # Cache the Qt and emscripten installation
             ${{ env.OUTPUTDIR }}
           # Adding version as cache key
-          key: ${{ runner.os }}__qt-${{ env.QT_VERSION }}__em-${{ env.EMSCRIPTEN }}__libegl1-v121
+          key: ${{ runner.os }}__qt-${{ env.QT_VERSION }}__em-${{ env.EMSCRIPTEN }}__libegl1-v122-layout
 
       - name: Install requirements (cache miss)
         if: steps.cached-versions.outputs.cache-hit != 'true'
